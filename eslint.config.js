@@ -26,6 +26,7 @@ export default [
       globals: {
         Buffer: 'readonly',
         Request: 'readonly',
+        process: 'readonly',
       },
     },
   },

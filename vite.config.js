@@ -37,11 +37,23 @@ function localContactApi() {
 
 export default defineConfig({
   plugins: [localContactApi()],
+  server: {
+    host: true,
+    port: 5173,
+    strictPort: true,
+    watch: {
+      usePolling: process.env.CHOKIDAR_USEPOLLING === 'true',
+    },
+  },
+  preview: {
+    host: true,
+    port: 4173,
+    strictPort: true,
+  },
   build: {
     rollupOptions: {
       input: {
         main: resolve(root, 'index.html'),
-        privacidad: resolve(root, 'privacidad.html'),
       },
     },
   },
