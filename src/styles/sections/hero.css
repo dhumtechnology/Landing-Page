@@ -1,0 +1,13 @@
+.hero {
+  padding-block: var(--space-16);
+}
+
+.hero h1 {
+  max-width: 16ch;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.hero p {
+  max-width: 38rem;
+  font-size: 1.125rem;
+}
