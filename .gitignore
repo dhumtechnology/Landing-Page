@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Entorno
+.env
+.env.local
+.env.*.local
+
+# Logs y sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

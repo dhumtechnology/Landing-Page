@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DHUM — landing page. Describe aquí el servicio o producto."
+    />
+    <title>DHUM</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="DHUM" />
+    <meta
+      property="og:description"
+      content="DHUM — landing page. Describe aquí el servicio o producto."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <div class="container header-inner">
+        <a class="logo" href="#inicio">DHUM</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          Menú
+        </button>
+        <nav id="nav-menu" class="nav" hidden>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container">
+          <h1>Construimos productos digitales claros y útiles</h1>
+          <p>
+            Landing sencilla para presentar DHUM, sus servicios y un canal de
+            contacto.
+          </p>
+          <a class="button" href="#contacto">Hablemos</a>
+        </div>
+      </section>
+
+      <section class="services" id="servicios">
+        <div class="container">
+          <h2>Servicios</h2>
+          <div class="services-grid" id="services-grid"></div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="container">
+          <h2>Contacto</h2>
+          <form id="contact-form" class="contact-form" novalidate>
+            <label>
+              Nombre
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              Correo
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="button" type="submit">Enviar</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> DHUM</p>
+        <a href="/privacidad.html">Privacidad y cookies</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
