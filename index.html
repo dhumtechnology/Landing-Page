@@ -4,24 +4,300 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DHUM</title>
+    <meta
+      name="description"
+      content="DHUM — ingeniería de software a la altura. Plataformas web, apps móviles e IA a medida."
+    />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <!-- SEO -->
-    <!-- <meta
-      name="description"
-      content="DHUM — landing page. DHUM es una empresa que se dedica a la creación de productos digitales claros y útiles."
-    /> -->
-    <!-- <meta property="og:title" content="DHUM" />
-    <meta
-      property="og:description"
-      content="DHUM — landing page. Describe aquí el servicio o producto."
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
     />
-    <meta property="og:image" content="/og-image.png" /> -->
     <link rel="stylesheet" href="/src/styles/main.css" />
   </head>
-
   <body>
-    <h1>DHUM</h1>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-bar">
+          <a class="brand" href="#inicio" aria-label="DHUM, inicio">
+            <img
+              src="/src/assets/logo/dhum-mark.svg"
+              alt=""
+              width="42"
+              height="45"
+            />
+            <span class="brand-name">dhum</span>
+          </a>
+          <a class="button button-nav" href="#contacto">Contáctanos</a>
+        </div>
+        <nav class="nav" aria-label="Principal">
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <h1>
+                Ingeniería de software a la altura
+                <br />
+                Sistemas que realmente escalan
+              </h1>
+              <p class="hero-copy">
+                Desarrollamos plataformas web, apps móviles e IA a medida
+                <br />
+                para empresas ambiciosas.
+              </p>
+            </div>
+            <div class="hero-mascot">
+              <img
+                src="/src/assets/images/mascot.png"
+                alt="Mascota de DHUM, un mapache con chaqueta verde"
+                width="259"
+                height="490"
+              />
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contacto">Conectemos</a>
+            <a class="button button-secondary" href="#proyectos">Ver proyectos</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="servicios">
+        <div class="container">
+          <header class="section-heading">
+            <p class="section-kicker">Qué hacemos</p>
+            <h2 class="section-title">Nuestros Servicios</h2>
+          </header>
+          <div class="services-carousel">
+            <div class="carousel-controls">
+              <button
+                class="icon-button"
+                type="button"
+                data-carousel-prev
+                aria-label="Servicio anterior"
+              >
+                <img
+                  src="/src/assets/icons/carousel-left.svg"
+                  alt=""
+                  width="41"
+                  height="41"
+                />
+              </button>
+            </div>
+            <div class="services-viewport">
+              <div class="services-grid" id="services-grid"></div>
+            </div>
+            <div class="carousel-controls">
+              <button
+                class="icon-button"
+                type="button"
+                data-carousel-next
+                aria-label="Servicio siguiente"
+              >
+                <img
+                  src="/src/assets/icons/carousel-right.svg"
+                  alt=""
+                  width="41"
+                  height="41"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="proyectos">
+        <div class="container">
+          <header class="section-heading">
+            <p class="section-kicker">Casos de éxito</p>
+            <h2 class="section-title">Proyectos Destacados</h2>
+          </header>
+          <div class="projects-list" id="projects-list"></div>
+          <div class="projects-desktop" id="projects-desktop"></div>
+        </div>
+      </section>
+
+      <section class="section process" id="procesos">
+        <div class="container">
+          <header class="section-heading">
+            <p class="section-kicker">Metodología</p>
+            <h2 class="section-title">Nuestros procesos</h2>
+          </header>
+          <ol class="process-list" id="process-list"></ol>
+        </div>
+      </section>
+
+      <section class="section stack" id="stack">
+        <div class="container">
+          <header class="section-heading">
+            <p class="section-kicker">Stack tecnológico</p>
+            <h2 class="section-title">Tecnologías que dominamos</h2>
+          </header>
+          <div class="tech-viewport">
+            <div class="tech-grid" id="tech-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="nosotros">
+        <div class="container">
+          <div class="about-intro">
+            <header class="section-heading">
+              <p class="section-kicker">Sobre nosotros</p>
+              <h2 class="section-title">Nuestro equipo</h2>
+            </header>
+            <p class="about-copy">
+              Construimos software robusto, óptimo y sofisticado.
+            </p>
+            <div class="badge-list">
+              <span class="badge">Transparencia</span>
+              <span class="badge">Escalabilidad</span>
+              <span class="badge">Ingeniería Pura</span>
+            </div>
+          </div>
+          <div class="team-grid" id="team-grid"></div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contacto">
+        <div class="container contact-layout">
+          <header class="section-heading">
+            <p class="section-kicker">Contáctanos</p>
+            <h2 class="section-title">Inicia tu proyecto hoy</h2>
+          </header>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>
+              <span class="visually-hidden">Nombre</span>
+              <input type="text" name="name" placeholder="Nombre" required />
+            </label>
+            <label>
+              <span class="visually-hidden">Correo</span>
+              <input type="email" name="email" placeholder="Correo" required />
+            </label>
+            <label>
+              <span class="visually-hidden">Mensaje</span>
+              <textarea
+                name="message"
+                placeholder="Mensaje"
+                rows="4"
+                required
+              ></textarea>
+            </label>
+            <button class="button button-submit" type="submit">
+              Enviar mensaje
+            </button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+
+          <aside class="contact-channels">
+            <a class="contact-channel" href="mailto:dhum.technology@gmail.com">
+              <img
+                src="/src/assets/icons/mail.svg"
+                alt=""
+                width="18.375"
+                height="18.375"
+              />
+              dhum.technology@gmail.com
+            </a>
+            <a class="button-whatsapp" href="#contacto">
+              <img
+                src="/src/assets/icons/whatsapp.svg"
+                alt=""
+                width="18.375"
+                height="18.375"
+              />
+              WhatsApp
+            </a>
+            <p class="contact-channel contact-channel-muted">
+              <img
+                src="/src/assets/icons/map-pin.svg"
+                alt=""
+                width="18.375"
+                height="18.375"
+              />
+              Lima, Perú · GMT-5
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#inicio" aria-label="DHUM, inicio">
+          <img
+            src="/src/assets/logo/dhum-mark-footer.svg"
+            alt=""
+            width="39"
+            height="39"
+          />
+          <span class="brand-name">dhum</span>
+        </a>
+        <p class="footer-legal">
+          <a href="/privacidad.html">Privacidad</a>
+          <span aria-hidden="true">|</span>
+          <a href="/terminos.html">Términos</a>
+          <span>© 2026 DHUM</span>
+        </p>
+        <div class="social-list">
+          <a href="#contacto" aria-label="Github">
+            <img
+              src="/src/assets/icons/github.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </a>
+          <a href="#contacto" aria-label="Linkedin">
+            <img
+              src="/src/assets/icons/linkedin.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </a>
+          <a href="#contacto" aria-label="Instagram">
+            <img
+              src="/src/assets/icons/instagram.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </a>
+          <a href="#contacto" aria-label="Youtube">
+            <img
+              src="/src/assets/icons/youtube.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </a>
+          <a href="#contacto" aria-label="Tiktok">
+            <img
+              src="/src/assets/icons/tiktok.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
 
     <script type="module" src="/src/main.js"></script>
   </body>

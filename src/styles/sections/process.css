@@ -1,0 +1,128 @@
+.process-list {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 0.95rem;
+  border-radius: var(--radius-md);
+  background: rgb(17 29 55 / 0.35);
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 2.125rem 1fr;
+  gap: 0.8rem;
+  align-items: center;
+  min-height: 4rem;
+}
+
+.process-index {
+  display: grid;
+  place-items: center;
+  width: 2.125rem;
+  height: 2.125rem;
+  border-radius: 999px;
+  background: #12d4ec;
+  color: var(--color-surface-strong);
+  font-size: 0.81rem;
+  font-weight: 700;
+}
+
+.process-index strong,
+.process-index em {
+  display: none;
+}
+
+.process-step h3 {
+  color: var(--color-text);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.process-step p {
+  color: var(--color-muted-2);
+  font-size: 0.81rem;
+}
+
+.process-arrow {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .process-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    padding: 0;
+    background: transparent;
+  }
+
+  .process-step {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 9.4rem;
+    text-align: center;
+  }
+
+  .process-step > div:last-of-type {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .process-index {
+    width: 1.89rem;
+    height: 1.89rem;
+    font-size: 0.98rem;
+  }
+
+  .process-step.is-active .process-index {
+    width: 9.375rem;
+    height: 9.375rem;
+    background: linear-gradient(180deg, #12d4ec, #0a7886);
+    color: var(--color-text);
+  }
+
+  .process-step.is-active .process-index span {
+    display: grid;
+    gap: 0.15rem;
+    justify-items: center;
+    padding: 0.8rem;
+    color: var(--color-surface-strong);
+  }
+
+  .process-step.is-active .process-index strong,
+  .process-step.is-active .process-index em {
+    display: block;
+  }
+
+  .process-step.is-active h3,
+  .process-step.is-active p {
+    display: none;
+  }
+
+  .process-step.is-active .process-index strong {
+    color: var(--color-text);
+    font-size: 1.02rem;
+  }
+
+  .process-step.is-active .process-index em {
+    color: var(--color-text);
+    font-size: 0.82rem;
+    font-style: normal;
+    font-weight: 400;
+  }
+
+  .process-step:not(.is-active) p {
+    display: none;
+  }
+
+  .process-arrow {
+    display: block;
+    width: 11.9392px;
+    height: 18.2553px;
+  }
+}

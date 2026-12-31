@@ -2,16 +2,89 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.75rem 1.25rem;
+  min-height: 2.8rem;
+  padding: 0.75rem 1.1rem;
   border: 0;
-  border-radius: 999px;
-  background: var(--color-accent);
-  color: #fff;
-  font: inherit;
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.3;
   text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    filter 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.button-primary {
+  background: linear-gradient(180deg, var(--color-green), var(--color-green-deep));
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+  background: linear-gradient(180deg, var(--color-bg), var(--color-surface-strong));
+}
+
+.button-secondary {
+  background: transparent;
+  border: 1.3px solid var(--color-line);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: linear-gradient(180deg, var(--color-bg), var(--color-surface-strong));
+}
+
+.button-nav {
+  min-height: 2.75rem;
+  min-width: 8.06rem;
+  background: linear-gradient(180deg, #08d9ee, var(--color-accent-deep));
+  color: var(--color-text-soft);
+}
+
+.button-nav:hover,
+.button-nav:focus-visible {
+  background: linear-gradient(180deg, var(--color-surface-strong), var(--color-bg));
+}
+
+.button-submit {
+  width: 100%;
+  min-height: 2.4rem;
+  background: linear-gradient(0deg, var(--color-bg), var(--color-surface-strong));
+  color: var(--color-text-soft);
+  font-size: 0.94rem;
+}
+
+.button-submit:hover,
+.button-submit:focus-visible {
+  filter: brightness(1.12);
+}
+
+.button-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.4rem;
+  padding: 0.5rem 0.7rem;
+  border: 1.3px solid var(--color-whatsapp-border);
+  border-radius: 0.41rem;
+  background: var(--color-whatsapp);
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.icon-button {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
 }
 
-.button:hover {
-  background: var(--color-accent-hover);
+.icon-button img {
+  width: 41px;
+  height: 41px;
 }

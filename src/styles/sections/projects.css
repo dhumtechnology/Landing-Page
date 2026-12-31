@@ -1,0 +1,49 @@
+.projects-list {
+  display: grid;
+  gap: 0.63rem;
+}
+
+.projects-desktop {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .projects-list {
+    display: none;
+  }
+
+  .projects-desktop {
+    display: grid;
+    justify-items: center;
+    gap: 3.1rem;
+    min-height: 30rem;
+    padding-block: 1.5rem;
+  }
+
+  .project-logo-moto {
+    width: min(100%, 53.8rem);
+    height: 7.5rem;
+    object-fit: contain;
+  }
+
+  .project-nenes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3.1rem;
+  }
+
+  .project-nenes img {
+    width: 11.8rem;
+    height: 11.25rem;
+    object-fit: contain;
+  }
+
+  .project-nenes p {
+    color: var(--color-project);
+    font-size: clamp(2.5rem, 6vw, 6.25rem);
+    font-weight: 800;
+    letter-spacing: -0.025rem;
+    line-height: 1;
+  }
+}
