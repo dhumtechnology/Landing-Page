@@ -2,65 +2,109 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgb(248 250 252 / 0.92);
-  border-bottom: 1px solid var(--color-border);
-  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-line);
+  background: rgb(13 22 44 / 0.86);
+  backdrop-filter: blur(10px);
 }
 
 .header-inner {
-  min-height: var(--header-height);
+  display: grid;
+  gap: 0.4rem;
+  padding-block: 0.75rem 0.4rem;
+}
+
+.header-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
 }
 
-.logo {
-  font-weight: 700;
-  color: var(--color-text);
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   text-decoration: none;
 }
 
-.menu-toggle {
-  border: 1px solid var(--color-border);
-  background: var(--color-surface);
-  border-radius: 0.5rem;
-  padding: 0.4rem 0.75rem;
-  font: inherit;
+.brand img {
+  width: 32.76px;
+  height: 34.574px;
+}
+
+.brand-name {
+  color: var(--color-text);
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.03rem;
+  line-height: 1;
 }
 
 .nav {
   display: flex;
-  gap: var(--space-4);
-}
-
-.nav[hidden] {
-  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 2.75rem;
 }
 
 .nav a {
-  color: var(--color-text);
+  color: var(--color-muted);
+  font-size: 0.81rem;
+  font-weight: 500;
   text-decoration: none;
 }
 
-@media (min-width: 768px) {
-  .menu-toggle {
-    display: none;
-  }
-
-  .nav,
-  .nav[hidden] {
-    display: flex;
-  }
+.nav a:hover,
+.nav a:focus-visible {
+  color: var(--color-text);
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    min-height: var(--header-height);
+    padding-block: 1.5rem;
+  }
+
+  .header-bar {
+    display: contents;
+  }
+
+  .site-header .brand {
+    order: 1;
+  }
+
+  .site-header .nav {
+    order: 2;
+  }
+
+  .site-header .button-nav {
+    order: 3;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 45px;
+  }
+
+  .brand-name {
+    font-size: 2.19rem;
+  }
+
+  .header-bar {
+    width: 100%;
+  }
+
   .nav {
-    position: absolute;
-    inset: var(--header-height) 0 auto;
-    flex-direction: column;
-    padding: var(--space-4);
-    background: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
+    justify-content: center;
+    gap: 2.05rem;
+    min-height: auto;
+  }
+
+  .nav a {
+    font-size: 1.125rem;
   }
 }
