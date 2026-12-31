@@ -1,14 +1,65 @@
 .container {
-  width: min(100% - 2rem, var(--container));
+  width: min(100% - (var(--page-pad) * 2), var(--container));
   margin-inline: auto;
 }
 
-main section {
-  padding-block: var(--space-16);
+.section {
+  padding-block: 1.875rem;
+}
+
+.section-heading {
+  display: grid;
+  gap: 0.33rem;
+  margin-bottom: 1.25rem;
+}
+
+.section-kicker {
+  color: var(--color-accent-2);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.053rem;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: var(--color-text);
+  font-size: 1.56rem;
+  font-weight: 800;
+  letter-spacing: -0.025rem;
+}
+
+@media (max-width: 767px) {
+  .section-heading {
+    text-align: center;
+    justify-items: center;
+  }
 }
 
 @media (min-width: 768px) {
-  .container {
-    width: min(100% - 3rem, var(--container));
+  :root {
+    --page-pad: 2rem;
+    --header-height: 6.9rem;
+  }
+
+  .section {
+    padding-block: 2.7rem;
+  }
+
+  .section-heading {
+    margin-bottom: 2.2rem;
+  }
+
+  .section-kicker {
+    font-size: 0.82rem;
+  }
+
+  .section-title {
+    font-size: 1.64rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --page-pad: 3rem;
   }
 }

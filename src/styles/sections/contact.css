@@ -1,3 +1,16 @@
-.contact {
-  background: var(--color-surface);
+.contact-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-channels {
+  align-content: start;
+}
+
+@media (min-width: 980px) {
+  .contact-layout {
+    grid-template-columns: minmax(12rem, 1fr) minmax(16rem, 21.6rem) minmax(16rem, 21.6rem);
+    gap: 1.3rem;
+    align-items: start;
+  }
 }

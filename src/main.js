@@ -1,15 +1,15 @@
 import { renderServices } from './components/serviceCard.js';
-import { initMobileMenu } from './features/mobileMenu.js';
+import { renderProjects } from './components/projectShowcase.js';
+import { renderProcess } from './components/processStep.js';
+import { renderTechnologies } from './components/techCard.js';
+import { renderTeam } from './components/teamCard.js';
+import { initServiceCarousel } from './features/serviceCarousel.js';
 import { initContactForm } from './features/contactForm.js';
 
-function setYear() {
-  const yearEl = document.getElementById('year');
-  if (yearEl) {
-    yearEl.textContent = String(new Date().getFullYear());
-  }
-}
-
 renderServices();
-initMobileMenu();
+renderProjects();
+renderProcess();
+renderTechnologies();
+renderTeam();
+initServiceCarousel();
 initContactForm();
-setYear();
